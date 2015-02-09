@@ -1,7 +1,7 @@
 # Create Post
 1. Change directory to the [_posts](https://github.com/MA-District-10/madistrict10.org/tree/gh-pages/_posts) folder
 2. Click the "+" at the end of the path, located above the file listing, to create a new post.
-3. Name it with the following format: YYYY-MM-DD-Title
+3. Name it with the following format: YYYY-MM-DD-Title.markdown
 4. Before adding content put the following at the top of the page (applies proper code to page).
 
     \---
