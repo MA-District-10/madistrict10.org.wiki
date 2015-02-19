@@ -14,6 +14,7 @@
 
 **TIP**
 * Look at how others post were done as reference.
+* Markdown syntax can be found here: https://help.github.com/articles/markdown-basics/
 
 ## Optional
 ### Meta
